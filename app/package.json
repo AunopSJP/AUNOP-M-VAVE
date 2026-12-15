@@ -1,0 +1,33 @@
+{
+  "name": "keywave-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keywave Studio — a beginner-friendly music learning and production studio for the M-VAVE SMK-25 II.",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "electron .",
+    "serve": "node scripts/screenshot.mjs",
+    "screenshot": "electron . --screenshot",
+    "mcp": "node server/mcp-server.mjs",
+    "mcp:stdio": "node server/mcp-server.mjs --stdio"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "electron": "^45.7.0",
+    "playwright-core": "^1.66.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.0"
+  }
+}

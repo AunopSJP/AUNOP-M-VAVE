@@ -1,0 +1,78 @@
+{
+  "version": 2,
+  "name": "# Role & Objective Act",
+  "request": "# Role & Objective\nAct as an expert Senior Audio Software Engineer and UI/UX Designer. Create a comprehensive, ultra-user-friendly, modern Desktop/Web-based Music Learning & Production Studio application specifically optimized for the **M-VAVE SMK-25 II** MIDI controller (25 velocity-sensitive mini-keys, 8 backlit velocity-sensitive pads, 8 endless rotary encoders, pitch/mod touch strips, octave/transpose buttons). \n\nThe primary target user is a complete beginner in music theory and music production. The UI must be visually intuitive, clutter-free, gamified where helpful, and require zero prior technical audio knowledge.\n\n# Core Architecture & Hardware Integration\n1. **Plug-and-Play M-VAVE SMK-25 II Mapping:**\n   - Auto-detect the M-VAVE SMK-25 II via WebMIDI / Native MIDI upon connection with a clear visual status indicator.\n   - Render an interactive, real-time 1:1 virtual replica of the SMK-25 II on screen (showing the 25 keys, 8 pads, and 8 knobs).\n   - Auto-map the 8 rotary encoders to control key synthesizer/effect parameters dynamically based on the active screen, with visual on-screen knob feedback.\n   - Auto-map the 8 pads for drum kits, chord triggers, or loop launching, syncing pad states visually on screen.\n\n# Key Modules & Features\n\n## 1. Interactive Song & Chord Learning Mode (\"Learn & Play\")\n- **Song Importer & AI Tab/MIDI Generator:** Allow users to import MIDI files, paste a song name/YouTube link (via AI integration), or pick from built-in popular song templates to generate playable chord progressions and melodies.\n- **Visual Key Guide (Synthesia-style + Chord Diagrams):** Light up the exact keys to press on the virtual SMK-25 II in real-time. Display simple chord names (e.g., \"Am7\", \"Fmaj7\") and finger placement hints.\n- **Smart Octave Shifting:** Since the SMK-25 II has 25 keys, include an \"Auto-Fit to 25 Keys\" toggle that automatically transposes melodies/chords into the playable 2-octave range and guides the user when to press the physical Octave +/- buttons.\n- **Practice Assistant:** Include \"Wait Mode\" (the song pauses until the user presses the correct keys on their SMK-25 II), tempo slowdown slider (50% - 100%), and A-B section looping.\n\n## 2. Beginner-Friendly Synth & Iconic Preset Playground (\"Sound Lab\")\n- **Iconic Song Presets Library:** Include a curated, searchable preset browser categorized by famous songs and vibes (e.g., *\"80s Analog Synth Lead - Inspired by The Weeknd 'Is There Someone Else'\"*, *\"Lo-Fi Electric Piano\"*, *\"Modern Trap 808\"*).\n- **Macro \"Easy-Tweak\" Controls:** Instead of complex oscillator/filter jargon, map the 8 physical knobs of the SMK-25 II to 8 intuitive macro controls with plain-English labels (e.g., *Warmth, Brightness, Space/Reverb, Retro Vibe, Punch, Shimmer, Volume, Wildness*).\n- **AI Sound Designer:** A text prompt box where the user can type *\"Make a dreamy synth pad like The Weeknd\"* and the app automatically configures the WebAudio/Synth engine parameters and updates the 8 knobs.\n\n## 3. Simplified DAW / Song Sketchpad (\"Quick Studio\")\n- **4-to-8 Track Loop-Based Arrangement:** A clean, colorful, grid-based mini-DAW designed for fast song creation without overwhelming menus.\n- **Built-in Smart Assistants:**\n  - *Scale Lock / Easy Chord Mode:* Allow single-finger chord triggering on the 25 keys so beginners never hit a \"wrong\" note.\n  - *Auto-Quantize:* Automatically snap slightly off-beat playing from the SMK-25 II to the grid.\n  - *One-Click Drum Grooves:* Use the 8 pads to finger-drum or trigger pre-made genre beats (Synthwave, Pop, Hip-Hop, Lo-Fi).\n- **Export:** One-click export to WAV, MP3, or standard MIDI file.\n\n## 4. Multi-AI & MCP (Model Context Protocol) Integration Hub\n- **MCP Server & Client Architecture:** Built-in support for connecting external AI models (Claude, ChatGPT, Gemini, local LLMs) via Model Context Protocol (MCP).\n- **Exposed MCP Tools:** Expose internal app functions as MCP tools so connected AIs can directly:\n  - Generate and load chord progressions/melodies into the Learning Mode or Studio tracks.\n  - Tweak synth parameters and generate custom presets in the Sound Lab.\n  - Analyze what the user is currently playing via MIDI input in real-time.\n- **Embedded AI Music Tutor & Co-Producer Sidebar:** A chat interface where the user can ask questions like *\"Why does this chord progression sound sad?\"*, *\"Give me a bassline to match my chords\"*, or *\"Adjust the synth to sound more vintage\"*, and the AI executes the action directly inside the app.\n\n# UI/UX & Design Requirements\n- **Visual Style:** Sleek dark mode with neon/pastel accents (inspired by modern hardware interfaces and Teenage Engineering / Ableton Note aesthetics).\n- **Zero-Jargon Onboarding:** Use tooltips with simple explanations for every button. Include a \"Guided Tour\" on first launch.\n- **Responsive Layout:** Split-screen workflow where the bottom 30% always displays the interactive SMK-25 II visual feedback bar (keys pressed, active knob mappings, pad assignments), and the top 70% switches seamlessly between `[Learn]`, `[Sound Lab]`, `[Studio]`, and `[AI Coach]`.\n\n# Technical Stack Preference\n- Build as a modern, responsive web/desktop app (e.g., React/Next.js + TypeScript + Tailwind CSS + Tone.js / WebAudio API + WebMIDI API + MCP SDK) so it runs smoothly with low-latency audio and direct hardware MIDI access. Provide clean, modular code structure with mock/starter presets and working MCP server endpoints ready for local or cloud AI connection.",
+  "target": {
+    "kind": "none"
+  },
+  "stack": "Electron",
+  "status": "ready",
+  "note": "Ready: all 2 checks pass.",
+  "created_ms": 1797344259424,
+  "updated_ms": 1797353089445,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1797348684815
+    },
+    {
+      "round": 1,
+      "check": "app-screenshot",
+      "passed": false,
+      "similarity": null,
+      "note": "There's no built program to start yet.",
+      "artifacts": [],
+      "at_ms": 1797348684835
+    },
+    {
+      "round": 2,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1797348972337
+    },
+    {
+      "round": 2,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1424×861).",
+      "artifacts": [
+        "checks\\round-2\\screenshot.png"
+      ],
+      "at_ms": 1797348975717
+    },
+    {
+      "round": 3,
+      "check": "build",
+      "passed": true,
+      "similarity": null,
+      "note": "Build succeeded.",
+      "artifacts": [],
+      "at_ms": 1797353085651
+    },
+    {
+      "round": 3,
+      "check": "app-screenshot",
+      "passed": true,
+      "similarity": null,
+      "note": "The program starts and draws (1424×861).",
+      "artifacts": [
+        "checks\\round-3\\screenshot.png"
+      ],
+      "at_ms": 1797353089429
+    }
+  ],
+  "agent_session": null,
+  "allowed_actions": [],
+  "last_reply": "Full Thai localization and simplified Beginner Mode are in: advanced controls (tempo fine-tuning, A–B loop, MIDI logs, grooves, MCP hub) now live behind a collapsible \"ตั้งค่าเพิ่มเติม (Advanced)\" button, the primary action is a big green \"เริ่มเล่นเลย (Start)\" button, and a \"โหมดกดนิ้วเดียวเป็นคอร์ด (1-Finger Chord)\" toggle sits right above the keyboard. I added the 5th tab \"🔥 โหมด The Weeknd\" with a dark-red/neon-purple theme, 8 era-based presets, 8 auto-mapped pads, 8 Thai knobs, and 4 quick-play chord + bassline starters. WebMIDI sync, the virtual SMK-25 II, and the MCP bridge (now 14 tools, including the new Weeknd presets/knobs/starters and 1-Finger Chord) still work, the app was rebuilt, and it passes all 65 UI checks, 37 MCP checks, and rebuild_check.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false
+}
